@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            background: #F1F3E0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h1{
+            font-weight: 600;
+            color: #4B5D48;
+        }
+        h5{
+            font-weight: 600;
+            color: #4B5D48;
+        }
+        input{
+            border-radius: 10px;
+            border: none;
+            outline:none;
+            background: #F1F3E0;
+            padding: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.313);
+        }
+        div{
+            padding: 40px;
+            width: 70%;
+            margin: 5px auto;
+            background: #D2DCB6;
+            border-radius: 10px;
+            text-align: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        ul{
+            padding: 0px; 
+            margin: 0px;
+            align-content: center;
+        }
+        li{
+            border-radius: 10px;
+            list-style-type: none;
+            background-color:#A1BC98;
+            margin: 2px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+
+        }
+        button{
+            background:#778873;
+            border-radius: 10px;
+            border: 0px;
+            color: #F1F3E0;
+            margin: 5px;
+            padding: 6px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.226);
+            cursor:pointer;/*changer cursor*/
+        }
+        button:hover{/*changer la couleur du button lorsque le cursor pointe sur button */
+            background:#5E6D5B;
+        }
+        .done{
+            text-decoration-line: line-through;
+            background:#D2DCB6;
+        }
+    </style>
+</head>
+<body>
+    <h1 align="center">✨Your to do list ✨</h1> 
+    <div>
+        <input type="text" id="task" placeholder="New Task" >
+        <button type="submit" id="btnadd">add</button><br><br>
+        <h5 >No tasks yet.</h5>
+        <ul id="UL1"></ul>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
